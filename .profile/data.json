@@ -1,5 +1,5 @@
 {
- "key": "d3f50886",
+ "key": "871194a0",
  "stars": 0,
  "contributions": 127,
  "repos": 8,
@@ -162,7 +162,7 @@
    "url": "https://github.com/LawnchairLauncher/lawnicons",
    "text": "Monochrome outlined brand icons for Android launchers.",
    "fork": false,
-   "stars": 2168,
+   "stars": 2172,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -175,7 +175,7 @@
    "url": "https://github.com/terrapkg/packages",
    "text": "Monorepo for Terra Packages",
    "fork": false,
-   "stars": 697,
+   "stars": 698,
    "language": "Rhai",
    "topics": [
     "fedora",

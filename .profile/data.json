@@ -1,5 +1,5 @@
 {
- "key": "772f0ab5",
+ "key": "d73c4f76",
  "stars": 0,
  "contributions": 140,
  "repos": 9,
@@ -142,7 +142,7 @@
    "url": "https://github.com/LawnchairLauncher/lawnicons",
    "text": "Monochrome outlined brand icons for Android launchers.",
    "fork": false,
-   "stars": 2200,
+   "stars": 2201,
    "language": "Kotlin",
    "topics": [
     "android",

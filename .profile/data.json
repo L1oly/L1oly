@@ -1,8 +1,8 @@
 {
- "key": "ce20537b",
+ "key": "cca1fdfb",
  "stars": 0,
- "contributions": 140,
- "repos": 9,
+ "contributions": 139,
+ "repos": 8,
  "followers": 1,
  "languages": [
   [
@@ -84,7 +84,7 @@
     "today": false
    },
    {
-    "c": 6,
+    "c": 5,
     "day": 15,
     "today": false
    },
@@ -150,7 +150,7 @@
    "url": "https://github.com/LawnchairLauncher/lawnicons",
    "text": "Monochrome outlined brand icons for Android launchers.",
    "fork": false,
-   "stars": 2206,
+   "stars": 2208,
    "language": "Kotlin",
    "topics": [
     "android",
@@ -163,7 +163,7 @@
    "url": "https://github.com/terrapkg/packages",
    "text": "Monorepo for Terra Packages",
    "fork": false,
-   "stars": 713,
+   "stars": 717,
    "language": "Rhai",
    "topics": [
     "fedora",
@@ -187,15 +187,6 @@
   }
  ],
  "all": [
-  {
-   "name": "Cogfly",
-   "url": "https://github.com/L1oly/Cogfly",
-   "text": "Cross-platform mod manager and mod installer for Hollow Knight: Silksong",
-   "fork": true,
-   "stars": 0,
-   "language": "Java",
-   "topics": []
-  },
   {
    "name": "DoodlebookOS",
    "url": "https://github.com/L1oly/DoodlebookOS",

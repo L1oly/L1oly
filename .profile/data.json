@@ -1,5 +1,5 @@
 {
- "key": "5369d091",
+ "key": "bb90cdd2",
  "stars": 0,
  "contributions": 177,
  "repos": 8,
@@ -167,7 +167,7 @@
    "url": "https://github.com/terrapkg/packages",
    "text": "Monorepo for Terra Packages",
    "fork": false,
-   "stars": 720,
+   "stars": 721,
    "language": "Rhai",
    "topics": [
     "fedora",
